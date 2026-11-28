@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>H. Moniksha | IT Student & Aspiring Cloud Engineer</title>
+  <meta name="description" content="Portfolio of H. Moniksha, 2nd-year Information Technology student at Dr. Mahalingam College of Engineering and Technology, interested in Cloud Computing, Java, C, and Web Development.">
+  <meta name="author" content="H. Moniksha">
+
+  <!-- Open Graph / Meta -->
+  <meta property="og:title" content="H. Moniksha | Developer Portfolio">
+  <meta property="og:description" content="2nd-year IT student at Dr. Mahalingam College of Engineering and Technology, exploring cloud technologies and real-world software.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========================================== -->
+  <!-- 1. HEADER / NAVBAR                         -->
+  <!-- ========================================== -->
+  <header class="site-header" id="top">
+    <div class="container header-container">
+      <a href="#top" class="brand" aria-label="H. Moniksha Homepage">
+        <span class="brand-monogram">HM</span>
+        <span class="brand-name">H. Moniksha</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-menu" id="navMenu" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Theme Toggle Button -->
+        <button type="button" class="theme-toggle-btn" id="themeToggle" aria-label="Toggle light and dark mode" title="Switch Theme">
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ========================================== -->
+    <!-- 2. ABOUT / HERO SECTION                    -->
+    <!-- ========================================== -->
+    <section class="section hero-section" id="about" data-reveal>
+      <div class="container hero-container">
+        <div class="hero-media">
+          <div class="profile-frame">
+            <!-- User places their actual 'profile.jpg' in the project folder -->
+            <img 
+              src="profile.jpg" 
+              alt="H. Moniksha" 
+              class="profile-img"
+              id="profileImage"
+              loading="eager"
+            />
+            <div class="profile-backdrop" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="hero-content">
+          <div class="hero-status">
+            <span class="status-indicator"></span>
+            <span class="status-text">Available for internships & projects</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-accent">H. Moniksha</span>
+          </h1>
+
+          <p class="hero-tagline">
+            Information Technology Student & Aspiring Cloud Engineer
+          </p>
+
+          <div class="hero-bio">
+            <p>
+              I'm a 2nd-year Information Technology student at Dr. Mahalingam College of Engineering and Technology, Pollachi, with a growing interest in cloud computing. I enjoy building practical, real-world software and am currently exploring how cloud technologies can power scalable, reliable applications.
+            </p>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Get in Touch</span>
+            </a>
+            <a href="https://github.com/monikshahari22" target="_blank" rel="noopener noreferrer" class="btn btn-icon" aria-label="Visit GitHub Profile" title="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/moniksha-hariharan-21372437b" target="_blank" rel="noopener noreferrer" class="btn btn-icon" aria-label="Visit LinkedIn Profile" title="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 3. SKILLS SECTION                          -->
+    <!-- ========================================== -->
+    <section class="section skills-section" id="skills" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Technical Proficiency</span>
+          <h2 class="section-title">Skills</h2>
+          <p class="section-description">
+            Core programming languages and web technologies used to build reliable software applications.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill 1: C -->
+          <div class="skill-card">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" aria-hidden="true">
+                <span class="skill-symbol">C</span>
+              </div>
+              <span class="skill-type">Programming Language</span>
+            </div>
+            <h3 class="skill-name">C</h3>
+            <p class="skill-description">
+              Procedural programming, memory management, pointers, and foundational data structures.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-subtag">Pointers</span>
+              <span class="skill-subtag">Data Structures</span>
+              <span class="skill-subtag">Algorithms</span>
+            </div>
+          </div>
+
+          <!-- Skill 2: HTML -->
+          <div class="skill-card">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" aria-hidden="true">
+                <span class="skill-symbol">&lt;/&gt;</span>
+              </div>
+              <span class="skill-type">Frontend Markup</span>
+            </div>
+            <h3 class="skill-name">HTML</h3>
+            <p class="skill-description">
+              Semantic markup, clean document structures, accessible layouts, and web standards.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-subtag">HTML5</span>
+              <span class="skill-subtag">Semantic UI</span>
+              <span class="skill-subtag">Accessibility</span>
+            </div>
+          </div>
+
+          <!-- Skill 3: CSS -->
+          <div class="skill-card">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" aria-hidden="true">
+                <span class="skill-symbol">#</span>
+              </div>
+              <span class="skill-type">Frontend Styling</span>
+            </div>
+            <h3 class="skill-name">CSS</h3>
+            <p class="skill-description">
+              Modern responsive design, Flexbox, CSS Grid, custom properties, and UI styling.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-subtag">CSS Grid</span>
+              <span class="skill-subtag">Flexbox</span>
+              <span class="skill-subtag">Responsive</span>
+            </div>
+          </div>
+
+          <!-- Skill 4: Java -->
+          <div class="skill-card">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" aria-hidden="true">
+                <span class="skill-symbol">☕</span>
+              </div>
+              <span class="skill-type">Object-Oriented</span>
+            </div>
+            <h3 class="skill-name">Java</h3>
+            <p class="skill-description">
+              Object-Oriented Programming (OOP), modular design, application logic, and core Java APIs.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-subtag">OOP</span>
+              <span class="skill-subtag">Collections</span>
+              <span class="skill-subtag">App Logic</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 4. PROJECTS SECTION                        -->
+    <!-- ========================================== -->
+    <section class="section projects-section" id="projects" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Featured Work</span>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-description">
+            Practical software projects built to solve real-world problems.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Bus Reservation System -->
+          <article class="project-card">
+            <div class="project-window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="window-title">bus-reservation-system</span>
+            </div>
+            
+            <div class="project-card-inner">
+              <div class="project-header">
+                <span class="project-category">Software Application</span>
+                <div class="project-links-top">
+                  <a href="https://github.com/monikshahari22" target="_blank" rel="noopener noreferrer" class="link-icon" title="View Source on GitHub" aria-label="Bus Reservation System GitHub Repository">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  </a>
+                </div>
+              </div>
+
+              <h3 class="project-title">Bus Reservation System</h3>
+              
+              <p class="project-description">
+                A system for booking and managing bus tickets online, allowing users to check seat availability, reserve seats, and manage bookings through a simple interface.
+              </p>
+
+              <div class="project-tech-stack">
+                <span class="tech-tag">C</span>
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">Java</span>
+              </div>
+
+              <div class="project-footer">
+                <a href="https://github.com/monikshahari22" target="_blank" rel="noopener noreferrer" class="project-action-link">
+                  <span>GitHub Repository</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </a>
+                <span class="demo-status-badge">Live Demo: Coming soon</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Portfolio Website -->
+          <article class="project-card">
+            <div class="project-window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="window-title">moniksha-portfolio</span>
+            </div>
+
+            <div class="project-card-inner">
+              <div class="project-header">
+                <span class="project-category">Web Development</span>
+                <div class="project-links-top">
+                  <a href="https://github.com/monikshahari22" target="_blank" rel="noopener noreferrer" class="link-icon" title="View Source on GitHub" aria-label="Portfolio Website GitHub Repository">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  </a>
+                </div>
+              </div>
+
+              <h3 class="project-title">Portfolio Website</h3>
+              
+              <p class="project-description">
+                A personal developer portfolio built to showcase my skills, projects, and background to recruiters and collaborators.
+              </p>
+
+              <div class="project-tech-stack">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+
+              <div class="project-footer">
+                <a href="https://github.com/monikshahari22" target="_blank" rel="noopener noreferrer" class="project-action-link">
+                  <span>GitHub Repository</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </a>
+                <span class="demo-status-badge">Live Demo: Coming soon</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Tecfino Web Page -->
+          <article class="project-card">
+            <div class="project-window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="window-title">tecfino-web-page</span>
+            </div>
+
+            <div class="project-card-inner">
+              <div class="project-header">
+                <span class="project-category">Frontend Design</span>
+                <div class="project-links-top">
+                  <a href="https://github.com/monikshahari22" target="_blank" rel="noopener noreferrer" class="link-icon" title="View Source on GitHub" aria-label="Tecfino Web Page GitHub Repository">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  </a>
+                </div>
+              </div>
+
+              <h3 class="project-title">Tecfino Web Page</h3>
+              
+              <p class="project-description">
+                A clean, modern web page project structured with responsive components, accessible typography, and intuitive navigation layout.
+              </p>
+
+              <div class="project-tech-stack">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+              </div>
+
+              <div class="project-footer">
+                <a href="https://github.com/monikshahari22" target="_blank" rel="noopener noreferrer" class="project-action-link">
+                  <span>GitHub Repository</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </a>
+                <span class="demo-status-badge">Live Demo: Coming soon</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 5. EDUCATION / EXPERIENCE SECTION          -->
+    <!-- ========================================== -->
+    <section class="section education-section" id="education" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Academic Journey</span>
+          <h2 class="section-title">Education & Experience</h2>
+          <p class="section-description">
+            Academic qualifications, institution, and engineering coursework.
+          </p>
+        </div>
+
+        <div class="education-card-wrapper">
+          <div class="education-card">
+            <div class="education-icon-col">
+              <div class="edu-icon-badge" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+              </div>
+            </div>
+
+            <div class="education-content">
+              <div class="education-meta">
+                <span class="edu-period">2nd Year</span>
+                <span class="cgpa-pill">CGPA: 8.5</span>
+              </div>
+
+              <h3 class="degree-title">B.Tech in Information Technology</h3>
+              <p class="institution-name">Dr. Mahalingam College of Engineering and Technology, Pollachi</p>
+
+              <div class="education-highlights">
+                <div class="highlight-item">
+                  <span class="highlight-label">Degree</span>
+                  <span class="highlight-value">B.Tech in Information Technology, 2nd Year</span>
+                </div>
+                <div class="highlight-item">
+                  <span class="highlight-label">Institution</span>
+                  <span class="highlight-value">Dr. Mahalingam College of Engineering and Technology, Pollachi</span>
+                </div>
+                <div class="highlight-item">
+                  <span class="highlight-label">Academic Performance</span>
+                  <span class="highlight-value">CGPA: 8.5</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 6. CONTACT SECTION                         -->
+    <!-- ========================================== -->
+    <section class="section contact-section" id="contact" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Let's Connect</span>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-description">
+            Feel free to reach out for opportunities, internships, or collaborative projects.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Links Column -->
+          <div class="contact-cards-col">
+            <!-- Email -->
+            <div class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div class="contact-card-info">
+                <span class="contact-card-label">Email</span>
+                <a href="mailto:monikshahari22@gmail.com" class="contact-card-link" id="emailLink">monikshahari22@gmail.com</a>
+              </div>
+              <button type="button" class="copy-btn" id="copyEmailBtn" aria-label="Copy email address to clipboard" title="Copy email">
+                <svg class="copy-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+              </button>
+            </div>
+
+            <!-- LinkedIn -->
+            <div class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </div>
+              <div class="contact-card-info">
+                <span class="contact-card-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/moniksha-hariharan-21372437b" target="_blank" rel="noopener noreferrer" class="contact-card-link">moniksha-hariharan-21372437b</a>
+              </div>
+              <a href="https://www.linkedin.com/in/moniksha-hariharan-21372437b" target="_blank" rel="noopener noreferrer" class="external-link-btn" aria-label="Visit LinkedIn Profile" title="Open LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+
+            <!-- GitHub -->
+            <div class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </div>
+              <div class="contact-card-info">
+                <span class="contact-card-label">GitHub</span>
+                <a href="https://github.com/monikshahari22" target="_blank" rel="noopener noreferrer" class="contact-card-link">github.com/monikshahari22</a>
+              </div>
+              <a href="https://github.com/monikshahari22" target="_blank" rel="noopener noreferrer" class="external-link-btn" aria-label="Visit GitHub Profile" title="Open GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+
+            <!-- ========================================================================= -->
+            <!-- VERCEL LIVE LINK PLACEHOLDER (FILL IN AFTER DEPLOYMENT)                   -->
+            <!-- Replace "https://your-portfolio-url.vercel.app" with your real Vercel URL -->
+            <!-- ========================================================================= -->
+            <div class="contact-card vercel-deployment-card">
+              <div class="contact-card-icon vercel-icon-wrap" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 22 20 2 20 12 2"></polygon></svg>
+              </div>
+              <div class="contact-card-info">
+                <span class="contact-card-label">Live Website (Vercel Deployment)</span>
+                <!-- VERCEL LIVE URL PLACEHOLDER - REPLACE BELOW LINK WHEN DEPLOYED -->
+                <a href="https://your-portfolio-url.vercel.app" target="_blank" rel="noopener noreferrer" class="contact-card-link vercel-link-placeholder" id="vercelLiveLink">
+                  https://your-portfolio-url.vercel.app
+                </a>
+              </div>
+              <span class="deployment-status-tag">Vercel Slot</span>
+            </div>
+          </div>
+
+          <!-- Quick Email Message Box -->
+          <div class="contact-message-col">
+            <div class="message-card">
+              <h3 class="message-card-title">Send a Quick Message</h3>
+              <p class="message-card-desc">
+                Have an inquiry or project proposal? Send an email directly to my inbox.
+              </p>
+              
+              <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                  <label for="senderName" class="form-label">Your Name</label>
+                  <input type="text" id="senderName" class="form-input" placeholder="e.g. Recruiter or Collaborator" required autocomplete="name">
+                </div>
+                
+                <div class="form-group">
+                  <label for="senderEmail" class="form-label">Your Email</label>
+                  <input type="email" id="senderEmail" class="form-input" placeholder="e.g. name@example.com" required autocomplete="email">
+                </div>
+
+                <div class="form-group">
+                  <label for="senderSubject" class="form-label">Subject</label>
+                  <input type="text" id="senderSubject" class="form-input" placeholder="e.g. Internship Opportunity / Collaboration" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="senderMessage" class="form-label">Message</label>
+                  <textarea id="senderMessage" class="form-textarea" rows="4" placeholder="Hello Moniksha, I'd like to get in touch regarding..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full">
+                  <span>Compose Email</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================== -->
+  <!-- 7. FOOTER                                  -->
+  <!-- ========================================== -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-left">
+        <p class="copyright-text">
+          &copy; 2026 H. Moniksha
+        </p>
+        <p class="footer-subtext">
+          Information Technology Student &bull; Dr. Mahalingam College of Engineering and Technology
+        </p>
+      </div>
+
+      <div class="footer-right">
+        <ul class="social-links-list" aria-label="Social Profiles">
+          <li>
+            <a href="https://www.linkedin.com/in/moniksha-hariharan-21372437b" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <span>LinkedIn</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/monikshahari22" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub Profile">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              <span>GitHub</span>
+            </a>
+          </li>
+        </ul>
+
+        <a href="#top" class="back-to-top" aria-label="Scroll back to top of page" title="Back to top">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Vanilla JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
